@@ -25,7 +25,7 @@ ArmorClass :default
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|13.5|72.9000015|22.5|70.8639755|
+|13.5|72.9000015|24|70.8639755|
 #### Weapons 1
 ####Weapon Name : Torpedo
 | Range | Aoe | Reload | Burst | Projectiles |

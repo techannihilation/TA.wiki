@@ -40,5 +40,6 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|200|200|
+|Default|240|240|
 |Subs|5|5|
+|Commanders|280|280|

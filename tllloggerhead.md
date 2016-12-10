@@ -25,7 +25,7 @@ ArmorClass :default
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|22.5|81.9000015|22.5|76.6319809|
+|22.5|81.9000015|27|76.6319809|
 #### Weapons 1
 ####Weapon Name : FlakCannon
 | Range | Aoe | Reload | Burst | Projectiles |

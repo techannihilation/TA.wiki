@@ -25,7 +25,7 @@ ArmorClass :default
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|68.6609955|205.983002|22.5|84.0479813|
+|68.6609955|205.983002|24|84.0479813|
 #### Weapons 1
 ####Weapon Name : LightningGun
 | Range | Aoe | Reload | Burst | Projectiles |

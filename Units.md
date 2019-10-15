@@ -5,7 +5,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcom.png) | [[armcom]] |Commander|Arm|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcom.png) | [[corcom]] |Commander|Core|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcom.png) | [[tllcom]] |Commander|The Lost Legacy|
-| ![](https://github.com/techannihilation/TA/luaui/images/oldunitpics/talon_com.png) | [[talon_com]] |Commander|Talon| 
+| ![](https://github.com/techannihilation/TA/blob/master/luaui/images/oldunitpics/talon_com.png) | [[talon_com]] |Commander|Talon| 
  
 | Unit Pic | UnitName | Name | Description |
 | :------- | :--- | :--------- | :---------- |
